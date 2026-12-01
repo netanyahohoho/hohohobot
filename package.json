@@ -1,0 +1,20 @@
+{
+  "name": "hohoho-distributor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Open-source SOL rewards distributor: pays the holder share of pump.fun creator fees pro-rata to holders",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.ts",
+    "dry-run": "node --env-file-if-exists=.env src/index.ts --dry-run --once",
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@pump-fun/pump-sdk": "^4.3.1",
+    "@solana/web3.js": "^1.99.0",
+    "bs58": "^6.0.0"
+  }
+}
